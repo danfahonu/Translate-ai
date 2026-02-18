@@ -1,0 +1,5 @@
+{
+  "name": "Translate AI",
+  "description": "An intelligent translation engine specialized in translating Chinese novels to Vietnamese with context memory and literary style.",
+  "requestFramePermissions": []
+}
